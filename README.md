@@ -19,4 +19,7 @@
   <a href="https://www.instagram.com/hamza.tah1r/">
     <img src="https://img.shields.io/badge/Personal_IG-@hamza.tah1r-8b5cf6?style=for-the-badge&logo=instagram&logoColor=white" alt="@hamza.tah1r" />
   </a>
+
+  <br/><br/>
+  <a href="https://github.com/Dillulu/ai-token-bank#readme"><strong>AI Token Bank</strong> &middot; Windows widget</a>
 </div>
